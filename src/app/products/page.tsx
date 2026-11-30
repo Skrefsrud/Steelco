@@ -20,9 +20,9 @@ export default function HomePage() {
                     />
 
                     <ProductCard
-                        imageSrc={'/assets/kabelkanal_heatpoint/Kabelkanal_1.PNG'}
+                        imageSrc={'/assets/kabelkanal_wirthwein/Wirthwein_kabelkanal_bilde.jpg'}
                         title='Kabelkanaler'
-                        shortDesc='Robuste plastkanaler fra Heatpoint og Wirthwein for jernbaneinfrastruktur.'
+                        shortDesc='Robuste plastkanaler fra Wirthwein for jernbaneinfrastruktur.'
                         link='/products/kabelkanaler'
                     />
 

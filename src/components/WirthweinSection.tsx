@@ -20,7 +20,7 @@ export default function WirthweinSection() {
             <div className='p-8 lg:p-12'>
                 {/* Simplified header */}
                 <div className='mb-8 rounded-lg border-l-4 border-[#f3661a] bg-gray-50 p-6'>
-                    <h2 className='text-4xl font-bold text-[#58565b]'>Wirthwein kabelkanal Type 1 og 2</h2>
+                    <h1 className='text-4xl font-bold text-[#58565b]'>Wirthwein kabelkanal Type 1 og 2</h1>
                 </div>
 
                 {/* Simplified Images Section */}
@@ -53,7 +53,7 @@ export default function WirthweinSection() {
                         <p className='mb-4 text-lg leading-relaxed font-medium text-[#58565b]'>
                             Plastkabelkanaler produsert av Wirthwein tilbyr den optimale løsningen for installasjon av
                             strøm- og datalinjer. Så langt har Deutsche Bahn AG og mange andre selskaper over hele
-                            verden installert mer enn 1 000 000 meter med Wirthwein sine kabelkanaler.
+                            verden installert mer enn 1,8 millioner meter med Wirthwein sine kabelkanaler.
                         </p>
                         <p className='mb-4 text-lg leading-relaxed font-medium text-[#58565b]'>
                             Kabelkanalene fra Wirthwein brukes også i solcelleanlegg, vindkraftverk og andre
