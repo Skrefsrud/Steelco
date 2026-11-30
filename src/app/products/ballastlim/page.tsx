@@ -109,7 +109,7 @@ return (
                                 <FileText className='h-6 w-6 text-[#f3661a]' />
                                 <h2 className='text-2xl font-bold text-[#58565b]'>Dokumentasjon</h2>
                             </div>
-                            <div className='flex flex-col gap-4 sm:flex-row'>
+                            <div className='flex flex-col gap-4 sm:flex-row sm:flex-wrap'>
                                 <DownloadButton href='/assets/lim/Produktblad_Ballastlim.pdf'>
                                     Produktblad ballastlim
                                 </DownloadButton>
@@ -117,6 +117,9 @@ return (
                                     href='/assets/lim/EN-L-L5000-A1-ballast_bonding_V1.0.pdf'
                                     variant='secondary'>
                                     Installasjonsmanual
+                                </DownloadButton>
+                                <DownloadButton href='/assets/Steelco_jernbaneprodukter_2026.pdf' variant='secondary'>
+                                    Presentasjon jernbaneprodukter
                                 </DownloadButton>
                             </div>
                         </div>

@@ -146,7 +146,7 @@ export default function WirthweinSection() {
                         <FileText className='h-6 w-6 text-[#f3661a]' />
                         <h3 className='text-xl font-bold text-[#58565b]'>Dokumentasjon</h3>
                     </div>
-                    <div className='flex flex-col gap-4 sm:flex-row'>
+                    <div className='flex flex-col gap-4 sm:flex-row sm:flex-wrap'>
                         <DownloadButton href='/assets/kabelkanal_wirthwein/WWAG_PRO_Railway-Cable-duct_en.pdf'>
                             Produktbrosjyre
                         </DownloadButton>
@@ -154,6 +154,9 @@ export default function WirthweinSection() {
                             href='/assets/kabelkanal_wirthwein/WWAG_PRO_Assembly-Instructions-Cable-Duct_en.pdf'
                             variant='secondary'>
                             Installasjonsinstruksjon
+                        </DownloadButton>
+                        <DownloadButton href='/assets/Steelco_jernbaneprodukter_2026.pdf' variant='secondary'>
+                            Presentasjon jernbaneprodukter
                         </DownloadButton>
                     </div>
                 </div>
