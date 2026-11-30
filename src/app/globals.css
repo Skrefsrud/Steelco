@@ -238,6 +238,7 @@
 
 @media (max-width: 768px) {
     .hero-background-image {
-        --hero-image-scale: 1;
+        /* Slightly over 1 so the blurred edge of the image stays outside the hero. */
+        --hero-image-scale: 1.03;
     }
 }

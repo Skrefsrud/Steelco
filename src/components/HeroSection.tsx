@@ -1,6 +1,6 @@
 'use client';
 
-import { useScroll } from '@/contexts/ScrollContext';
+import { useParallax } from '@/hooks/useParallax';
 
 import FadeInWrapper from './FadeInWrapper';
 import HeroBackground from './HeroBackground';
@@ -8,7 +8,7 @@ import HeroContent from './HeroContent';
 import ScrollIndicator from './scroll-indicator';
 
 export default function HeroSection() {
-    const { scrollY } = useScroll();
+    const contentRef = useParallax<HTMLDivElement>(0.2);
 
     return (
         <section className='relative h-screen overflow-hidden'>
@@ -17,9 +17,10 @@ export default function HeroSection() {
             {/* Main Content */}
             <div className='relative z-10 flex h-full items-center justify-center px-4'>
                 <div
+                    ref={contentRef}
                     className='max-w-4xl text-white'
                     style={{
-                        transform: `translateY(${scrollY * 0.2}px)`
+                        transform: 'translateY(var(--parallax-y, 0px))'
                     }}>
                     <FadeInWrapper>
                         <HeroContent />

@@ -6,7 +6,6 @@ import localFont from 'next/font/local';
 import '@/app/globals.css';
 import NavigationBar from '@/app/home-components/NavigationBar';
 import Footer from '@/components/Footer';
-import { ScrollProvider } from '@/contexts/ScrollContext';
 import { Analytics } from '@vercel/analytics/react';
 
 const geistSans = localFont({
@@ -35,11 +34,9 @@ const Layout = ({ children }: Readonly<{ children: ReactNode }>) => {
         <html suppressHydrationWarning lang='nb'>
             <body
                 className={`${geistSans.variable} ${geistMono.variable} bg-background text-foreground overscroll-none antialiased`}>
-                <ScrollProvider>
-                    <NavigationBar />
-                    {children}
-                    <Footer />
-                </ScrollProvider>
+                <NavigationBar />
+                {children}
+                <Footer />
                 <Analytics />
             </body>
         </html>
