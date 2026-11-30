@@ -209,7 +209,9 @@ export default function IsoblockPage() {
                                     variant='secondary'>
                                     Dokumentasjon Isoblock
                                 </DownloadButton>
-                                <DownloadButton href='/assets/Steelco_jernbaneprodukter_2026.pdf' variant='secondary'>
+                                <DownloadButton
+                                    href='/assets/isoblock/Steelco_jernbaneprodukter_2026.pdf'
+                                    variant='secondary'>
                                     Presentasjon jernbaneprodukter
                                 </DownloadButton>
                             </div>
