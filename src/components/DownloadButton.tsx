@@ -21,7 +21,7 @@ export default function DownloadButton({ href, children, variant = 'primary' }: 
             download
             target='_blank'
             rel='noopener noreferrer'>
-            <svg className='mr-2 h-5 w-5' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
+            <svg className='mr-2 h-5 w-5 shrink-0' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
                 <path
                     strokeLinecap='round'
                     strokeLinejoin='round'

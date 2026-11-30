@@ -11,7 +11,7 @@ export default function IsoblockPage() {
         { icon: TrendingDown, text: 'Opptil 50% energibesparelse' },
         { icon: Thermometer, text: 'Effektiv utnyttelse av sporvekselvarme' },
         { icon: Zap, text: 'Økt tilgjengelighet av sporvekslere' },
-        { icon: Hourglass, text: 'Lang produktlevetid på 20 år' }
+        { icon: Hourglass, text: 'Forventet produktlevetid på 10 år' }
     ];
 
     const description = `
@@ -200,7 +200,7 @@ export default function IsoblockPage() {
                                 <FileText className='h-6 w-6 text-[#f3661a]' />
                                 <h2 className='text-2xl font-bold text-[#58565b]'>Dokumentasjon</h2>
                             </div>
-                            <div className='flex flex-col gap-4 sm:flex-row'>
+                            <div className='flex flex-col gap-4 sm:flex-row sm:flex-wrap'>
                                 <DownloadButton href='/assets/isoblock/Isoblock_produktblad_2026.pdf'>
                                     Isoblock produktblad
                                 </DownloadButton>
@@ -208,6 +208,11 @@ export default function IsoblockPage() {
                                     href='/assets/isoblock/Dokumentasjon_Isoblock.pdf'
                                     variant='secondary'>
                                     Dokumentasjon Isoblock
+                                </DownloadButton>
+                                <DownloadButton
+                                    href='/assets/isoblock/Steelco_jernbaneprodukter_2026.pdf'
+                                    variant='secondary'>
+                                    Presentasjon jernbaneprodukter
                                 </DownloadButton>
                             </div>
                         </div>
