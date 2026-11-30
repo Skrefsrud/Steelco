@@ -46,7 +46,7 @@ export default function ScrollIndicator({ className, onClick, variant = 'subtle'
         <button
             onClick={handleClick}
             className={cn(
-                'flex items-center justify-center rounded-full bg-gray-100/60 backdrop-blur-sm transition-all duration-500 hover:bg-gray-200/70 focus:ring-1 focus:ring-gray-300 focus:ring-offset-1 focus:outline-none',
+                'flex items-center justify-center rounded-full bg-gray-100/60 transition-all duration-500 hover:bg-gray-200/70 focus:ring-1 focus:ring-gray-300 focus:ring-offset-1 focus:outline-none',
                 sizeClasses[size],
                 animationClasses[variant],
                 className

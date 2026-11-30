@@ -1,30 +1,28 @@
-// components/HeroBackground.tsx
 'use client';
 
-// or remove it if you make this a server component
 import Image from 'next/image';
 
-import { useScroll } from '@/contexts/ScrollContext';
-
-// components/HeroBackground.tsx
+import { useParallax } from '@/hooks/useParallax';
 
 export default function HeroBackground() {
-    const { scrollY } = useScroll();
+    const imageRef = useParallax<HTMLImageElement>(0.5);
 
     return (
         <div className='absolute inset-0 overflow-hidden'>
             <Image
+                ref={imageRef}
                 alt='Hero background'
                 src='/hero_image.JPG?height=1080&width=1920'
                 fill
                 priority
-                className='object-cover hero-background-image'
+                sizes='100vw'
+                className='hero-background-image hero-parallax-image object-cover blur-[2px]'
                 style={{
-                    transform: `translateY(${scrollY * 0.5}px) scale(var(--hero-image-scale, 1.2))`
+                    transform: 'translateY(var(--parallax-y, 0px)) scale(var(--hero-image-scale, 1.2))'
                 }}
             />
-            {/* Dark Overlay + Blur */}
-            <div className='absolute inset-0 bg-black/50 backdrop-blur-[2px]' />
+            {/* Dark overlay. The blur sits on the image itself, which is far cheaper than a backdrop filter. */}
+            <div className='absolute inset-0 bg-black/50' />
         </div>
     );
 }
