@@ -18,7 +18,7 @@ export default function HeroSection() {
             <div className='relative z-10 flex h-full items-center justify-center px-4'>
                 <div
                     ref={contentRef}
-                    className='max-w-4xl text-white'
+                    className='hero-parallax-content max-w-4xl text-white'
                     style={{
                         transform: 'translateY(var(--parallax-y, 0px))'
                     }}>

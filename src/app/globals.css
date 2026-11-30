@@ -242,3 +242,50 @@
         --hero-image-scale: 1.03;
     }
 }
+
+/*
+ * Hero parallax, driven by the scroll position itself. The browser runs this in step
+ * with scrolling, so it stays smooth on phones. The image moves at half the scroll
+ * speed and the text at a fifth, until the hero (8rem header + one screen) is gone.
+ * Browsers without support skip this block; see src/hooks/useParallax.ts.
+ */
+@supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .hero-parallax-image,
+        .hero-parallax-content {
+            --hero-scroll-distance: calc(100vh + 8rem);
+            animation-duration: auto;
+            animation-timing-function: linear;
+            animation-fill-mode: both;
+            animation-timeline: scroll(root block);
+            animation-range: 0px var(--hero-scroll-distance);
+            will-change: transform;
+        }
+
+        .hero-parallax-image {
+            animation-name: hero-parallax-image;
+        }
+
+        .hero-parallax-content {
+            animation-name: hero-parallax-content;
+        }
+    }
+}
+
+@keyframes hero-parallax-image {
+    from {
+        transform: translateY(0) scale(var(--hero-image-scale, 1.2));
+    }
+    to {
+        transform: translateY(calc(var(--hero-scroll-distance) * 0.5)) scale(var(--hero-image-scale, 1.2));
+    }
+}
+
+@keyframes hero-parallax-content {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(calc(var(--hero-scroll-distance) * 0.2));
+    }
+}

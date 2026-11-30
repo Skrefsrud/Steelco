@@ -16,7 +16,7 @@ export default function HeroBackground() {
                 fill
                 priority
                 sizes='100vw'
-                className='hero-background-image object-cover blur-[2px]'
+                className='hero-background-image hero-parallax-image object-cover blur-[2px]'
                 style={{
                     transform: 'translateY(var(--parallax-y, 0px)) scale(var(--hero-image-scale, 1.2))'
                 }}

@@ -2,10 +2,14 @@
 
 import { useEffect, useRef } from 'react';
 
-// Devices with a mouse scroll in step with JavaScript, so the effect is smooth there.
-// Phones scroll on a separate thread and repaint late, which made the hero stutter
-// and left stale lines behind the moving buttons. They get a still hero instead.
-const PARALLAX_QUERY = '(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)';
+// Fallback only. Browsers with CSS scroll-driven animations run the hero parallax
+// from globals.css, in step with the scroll and without JavaScript.
+//
+// Without that support, devices with a mouse scroll in step with JavaScript, so the
+// effect is smooth there. Phones scroll on a separate thread and repaint late, which
+// made the hero stutter and left stale lines behind the moving buttons, so older
+// phones get a still hero instead.
+const FALLBACK_QUERY = '(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)';
 
 /**
  * Sets the CSS variable `--parallax-y` on the returned ref to `scrollY * factor`.
@@ -18,7 +22,9 @@ export function useParallax<T extends HTMLElement>(factor: number) {
         const element = ref.current;
         if (!element) return;
 
-        const query = window.matchMedia(PARALLAX_QUERY);
+        if (CSS.supports('animation-timeline: scroll()')) return;
+
+        const query = window.matchMedia(FALLBACK_QUERY);
         let frame = 0;
 
         const apply = () => {
